@@ -2039,7 +2039,7 @@ class MainWindow(QMainWindow):
         dialog.exec()
 
     def open_update_page(self):
-        QDesktopServices.openUrl(QUrl("https://www.playground.ru/"))  # Ссылка на пост с CLMM
+        QDesktopServices.openUrl(QUrl("https://www.playground.ru/caribbean_legend/file/caribbean_legend_clmodmanager-1900695"))  # Ссылка на пост с CLMM
 
     def _load_mod_info_html(self, mod_name):
         txt_path = MODS_TXT_DIR / f"{mod_name}.txt"
